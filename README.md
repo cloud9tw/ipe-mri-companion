@@ -2,11 +2,21 @@
 
 IPE 第 5 組 · 跨職類教學用手機網頁 · v1.2
 
+## 手機掃碼試用
+
+用手機相機掃描下方 QR Code。若正在手機上閱讀，直接點選網址即可開啟。
+
+[https://cloud9tw.github.io/ipe-mri-companion/](https://cloud9tw.github.io/ipe-mri-companion/)
+
+[![掃描 QR Code 開啟 MRI 安心檢查小幫手](IPE5-GitHub-Pages.png)](https://cloud9tw.github.io/ipe-mri-companion/)
+
+## 教學情境
+
 謝先生住院期間安排腰椎 MRI，檢查臨時改到晚上。他有心律調節器、正在用止痛貼片，也擔心密閉空間。家屬能否陪伴，還要再確認。這個虛構案例讓學員練習如何核對資料、找出需要追蹤的問題，並把病人的顧慮帶進交班。
 
 ## 快速試用
 
-1. [下載專案 ZIP](https://github.com/cloud9tw/ipe-mri-companion/archive/refs/heads/main.zip)，解壓縮後用瀏覽器開啟 [index.html](index.html)。手機若只顯示檔案預覽，請改用電腦瀏覽器開啟，或在支援 JavaScript 的網頁伺服器上提供此檔。
+1. [開啟 MRI 安心檢查小幫手](https://cloud9tw.github.io/ipe-mri-companion/)。
 2. 選「注意事項」，在「教學演練」選 **C 卡**，按「帶入資料並核對」。
 3. 核對主機和兩條導線的廠牌，查看跨廠牌提示及兩家原廠的查詢連結。
 4. 按「篩檢摘要與 ISBAR」，將家屬陪伴設為「家屬表示無法陪伴」，目前感受選「我很怕密閉空間」。
@@ -51,6 +61,8 @@ IPE 第 5 組 · 跨職類教學用手機網頁 · v1.2
 本工具供教學演練。通知與交班稿僅供畫面展示及複製，實際 MRI 安全條件須由醫療團隊查核。MVP 首頁與教案的年齡記載有差異，交班稿將年齡列為待核對。
 
 ## 專案檔案
+
+[下載專案 ZIP](https://github.com/cloud9tw/ipe-mri-companion/archive/refs/heads/main.zip)，解壓縮後可用電腦瀏覽器開啟 `index.html`。
 
 - [index.html](index.html) 包含介面、語音、教學流程、jsQR 與 Tesseract.js。
 - [cards/](cards/) 收錄六張 1620 × 1020 的 PNG 教學模擬卡。
