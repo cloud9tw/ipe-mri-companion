@@ -8,7 +8,7 @@ IPE 第 5 組 · 跨職類教學用手機網頁 · v1.2
 
 [https://cloud9tw.github.io/ipe-mri-companion/](https://cloud9tw.github.io/ipe-mri-companion/)
 
-[![掃描 QR Code 開啟 MRI 安心檢查小幫手](IPE5-GitHub-Pages.png)](https://cloud9tw.github.io/ipe-mri-companion/)
+[![掃描 QR Code 開啟 MRI 安心檢查小幫手](https://cloud9tw.github.io/ipe-mri-companion/IPE5-GitHub-Pages.png?v=1)](https://cloud9tw.github.io/ipe-mri-companion/)
 
 ## 教學情境
 
